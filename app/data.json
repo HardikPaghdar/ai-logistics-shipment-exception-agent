@@ -1,0 +1,38 @@
+[
+  {
+    "id": "SH-101",
+    "customer": "Sample Retail",
+    "promised": "2026-12-03",
+    "events": [
+      {
+        "date": "2026-12-01",
+        "status": "in_transit"
+      }
+    ],
+    "critical": true
+  },
+  {
+    "id": "SH-102",
+    "customer": "Sample Supply",
+    "promised": "2026-12-06",
+    "events": [
+      {
+        "date": "2026-12-04",
+        "status": "customs_hold"
+      }
+    ],
+    "critical": false
+  },
+  {
+    "id": "SH-103",
+    "customer": "Sample Shop",
+    "promised": "2026-12-04",
+    "events": [
+      {
+        "date": "2026-12-04",
+        "status": "delivered"
+      }
+    ],
+    "critical": false
+  }
+]
